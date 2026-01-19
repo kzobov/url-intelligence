@@ -28,3 +28,10 @@ venv/
 # Output files that might contain sensitive data
 *.private.md
 *.private.csv
+
+# Analysis outputs (generated, not tracked)
+url_analysis_output.md
+url_analysis_sorted.csv
+learning_roadmap.md
+*_output.md
+*_output.csv

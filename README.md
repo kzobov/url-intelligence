@@ -24,15 +24,13 @@ This tool transforms raw URL lists into actionable intelligence reports. It's de
 ```
 url-intelligence/
 ├── README.md                    # This file
-├── skills/
-│   └── url-intelligence/
-│       ├── SKILL.md            # Skill metadata and description
-│       ├── PROMPT.md           # System prompt for the pipeline
-│       └── examples/
-│           └── sample_input.txt # Example input format
-├── url_analysis_output.md       # Generated analysis report
-├── url_analysis_sorted.csv      # CSV export of results
-└── learning_roadmap.md          # Curated learning path
+├── .gitignore
+└── skills/
+    └── url-intelligence/
+        ├── SKILL.md            # Skill metadata and description
+        ├── PROMPT.md           # System prompt for the pipeline
+        └── examples/
+            └── sample_input.txt # Example input format
 ```
 
 ## Usage
