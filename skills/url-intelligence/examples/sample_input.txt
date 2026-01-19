@@ -1,0 +1,12 @@
+# Sample URL Input
+
+https://www.deeplearning.ai/courses/
+https://github.com/rasbt/LLMs-from-scratch
+https://python.langchain.com/docs/tutorials/rag/
+https://arxiv.org/abs/2309.17012
+https://www.youtube.com/watch?v=example
+https://www.amazon.com/product/example
+https://docs.anthropic.com/en/docs/resources/courses
+https://github.com/microsoft/autogen
+https://www.freecodecamp.org/news/what-are-progressive-web-apps-pwa-guide/
+https://aiindex.stanford.edu/report/

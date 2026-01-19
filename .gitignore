@@ -1,0 +1,30 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Node (if adding tooling later)
+node_modules/
+npm-debug.log
+
+# Python (if adding tooling later)
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+
+# Output files that might contain sensitive data
+*.private.md
+*.private.csv
